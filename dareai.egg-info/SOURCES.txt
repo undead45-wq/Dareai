@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+dareai/__init__.py
+dareai/cli.py
+dareai/config.py
+dareai.egg-info/PKG-INFO
+dareai.egg-info/SOURCES.txt
+dareai.egg-info/dependency_links.txt
+dareai.egg-info/entry_points.txt
+dareai.egg-info/requires.txt
+dareai.egg-info/top_level.txt
+dareai/providers/__init__.py
+dareai/providers/router.py
+tests/test_config.py
+tests/test_router.py
