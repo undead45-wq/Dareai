@@ -1,0 +1,13 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "React development skill for building modern web applications",
+  "author": "DareCode AI Team",
+  "category": "frontend",
+  "dependencies": [],
+  "keywords": ["react", "frontend", "javascript", "web", "components"],
+  "license": "MIT",
+  "homepage": "https://reactjs.org/",
+  "repository": "https://github.com/facebook/react.git",
+  "min_dareai_version": "0.1.0"
+}

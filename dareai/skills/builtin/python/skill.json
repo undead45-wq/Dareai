@@ -1,0 +1,26 @@
+{
+  "name": "python",
+  "version": "1.0.0",
+  "description": "Python development skill for backend scripting, data science, and automation",
+  "author": "DareCode AI Team",
+  "category": "backend",
+  "dependencies": [],
+  "keywords": ["python", "backend", "scripting", "data-science", "automation"],
+  "license": "MIT",
+  "homepage": "https://www.python.org/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/python/cpython.git"
+  },
+  "min_dareai_version": "0.1.0",
+  "provides": {
+    "prompt_templates": ["python-dev-prompt"],
+    "code_templates": ["function", "class", "module"],
+    "commands": [
+      "python:create-function",
+      "python:create-class",
+      "python:refactor",
+      "python:add-type-hints"
+    ]
+  }
+}
